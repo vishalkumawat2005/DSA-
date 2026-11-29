@@ -4,7 +4,7 @@ class Solution:
         total_sec=0
         for i in nums:
             total+=i
-            while i>0:
+            while i!=0:
                 digit=i%10
                 total_sec=total_sec+digit
                 i//=10
