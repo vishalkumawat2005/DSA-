@@ -205,6 +205,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/vishalkumawat2005/DSA-/tree/master/0268-missing-number) |
 | [0832-flipping-an-image](https://github.com/vishalkumawat2005/DSA-/tree/master/0832-flipping-an-image) |
+| [1486-xor-operation-in-an-array](https://github.com/vishalkumawat2005/DSA-/tree/master/1486-xor-operation-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -224,6 +225,7 @@
 | [0258-add-digits](https://github.com/vishalkumawat2005/DSA-/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/vishalkumawat2005/DSA-/tree/master/0268-missing-number) |
 | [0976-largest-perimeter-triangle](https://github.com/vishalkumawat2005/DSA-/tree/master/0976-largest-perimeter-triangle) |
+| [1486-xor-operation-in-an-array](https://github.com/vishalkumawat2005/DSA-/tree/master/1486-xor-operation-in-an-array) |
 | [1641-count-sorted-vowel-strings](https://github.com/vishalkumawat2005/DSA-/tree/master/1641-count-sorted-vowel-strings) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/vishalkumawat2005/DSA-/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/vishalkumawat2005/DSA-/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
