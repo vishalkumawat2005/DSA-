@@ -62,6 +62,7 @@
 | [2498-frog-jump-ii](https://github.com/vishalkumawat2005/DSA-/tree/master/2498-frog-jump-ii) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/vishalkumawat2005/DSA-/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/vishalkumawat2005/DSA-/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2942-find-words-containing-character](https://github.com/vishalkumawat2005/DSA-/tree/master/2942-find-words-containing-character) |
 | [3693-climbing-stairs-ii](https://github.com/vishalkumawat2005/DSA-/tree/master/3693-climbing-stairs-ii) |
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/vishalkumawat2005/DSA-/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 ## Sorting
@@ -279,6 +280,7 @@
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/vishalkumawat2005/DSA-/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vishalkumawat2005/DSA-/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2390-removing-stars-from-a-string](https://github.com/vishalkumawat2005/DSA-/tree/master/2390-removing-stars-from-a-string) |
+| [2942-find-words-containing-character](https://github.com/vishalkumawat2005/DSA-/tree/master/2942-find-words-containing-character) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
