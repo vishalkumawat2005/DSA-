@@ -64,6 +64,7 @@
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/vishalkumawat2005/DSA-/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/vishalkumawat2005/DSA-/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2942-find-words-containing-character](https://github.com/vishalkumawat2005/DSA-/tree/master/2942-find-words-containing-character) |
+| [3024-type-of-triangle](https://github.com/vishalkumawat2005/DSA-/tree/master/3024-type-of-triangle) |
 | [3693-climbing-stairs-ii](https://github.com/vishalkumawat2005/DSA-/tree/master/3693-climbing-stairs-ii) |
 | [3956-maximum-sum-of-m-non-overlapping-subarrays-i](https://github.com/vishalkumawat2005/DSA-/tree/master/3956-maximum-sum-of-m-non-overlapping-subarrays-i) |
 ## Sorting
@@ -79,6 +80,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/vishalkumawat2005/DSA-/tree/master/0976-largest-perimeter-triangle) |
 | [1029-two-city-scheduling](https://github.com/vishalkumawat2005/DSA-/tree/master/1029-two-city-scheduling) |
 | [1338-reduce-array-size-to-the-half](https://github.com/vishalkumawat2005/DSA-/tree/master/1338-reduce-array-size-to-the-half) |
+| [3024-type-of-triangle](https://github.com/vishalkumawat2005/DSA-/tree/master/3024-type-of-triangle) |
 ## Two Pointers
 |  |
 | ------- |
@@ -235,6 +237,7 @@
 | [2652-sum-multiples](https://github.com/vishalkumawat2005/DSA-/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/vishalkumawat2005/DSA-/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/vishalkumawat2005/DSA-/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3024-type-of-triangle](https://github.com/vishalkumawat2005/DSA-/tree/master/3024-type-of-triangle) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -270,6 +273,7 @@
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/vishalkumawat2005/DSA-/tree/master/0976-largest-perimeter-triangle) |
+| [3024-type-of-triangle](https://github.com/vishalkumawat2005/DSA-/tree/master/3024-type-of-triangle) |
 ## String
 |  |
 | ------- |
