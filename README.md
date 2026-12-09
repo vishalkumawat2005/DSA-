@@ -288,6 +288,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vishalkumawat2005/DSA-/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2390-removing-stars-from-a-string](https://github.com/vishalkumawat2005/DSA-/tree/master/2390-removing-stars-from-a-string) |
 | [2942-find-words-containing-character](https://github.com/vishalkumawat2005/DSA-/tree/master/2942-find-words-containing-character) |
+| [3019-number-of-changing-keys](https://github.com/vishalkumawat2005/DSA-/tree/master/3019-number-of-changing-keys) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
