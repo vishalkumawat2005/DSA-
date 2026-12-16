@@ -27,6 +27,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vishalkumawat2005/DSA-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/vishalkumawat2005/DSA-/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vishalkumawat2005/DSA-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/vishalkumawat2005/DSA-/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/vishalkumawat2005/DSA-/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/vishalkumawat2005/DSA-/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/vishalkumawat2005/DSA-/tree/master/0283-move-zeroes) |
@@ -75,6 +76,7 @@
 | [0015-3sum](https://github.com/vishalkumawat2005/DSA-/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/vishalkumawat2005/DSA-/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/vishalkumawat2005/DSA-/tree/master/0018-4sum) |
+| [0169-majority-element](https://github.com/vishalkumawat2005/DSA-/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/vishalkumawat2005/DSA-/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/vishalkumawat2005/DSA-/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/vishalkumawat2005/DSA-/tree/master/0435-non-overlapping-intervals) |
@@ -222,6 +224,7 @@
 | [0141-linked-list-cycle](https://github.com/vishalkumawat2005/DSA-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vishalkumawat2005/DSA-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/vishalkumawat2005/DSA-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/vishalkumawat2005/DSA-/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/vishalkumawat2005/DSA-/tree/master/0268-missing-number) |
 | [1338-reduce-array-size-to-the-half](https://github.com/vishalkumawat2005/DSA-/tree/master/1338-reduce-array-size-to-the-half) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/vishalkumawat2005/DSA-/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -248,6 +251,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vishalkumawat2005/DSA-/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/vishalkumawat2005/DSA-/tree/master/0169-majority-element) |
 ## Union-Find
 |  |
 | ------- |
@@ -388,4 +392,12 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/vishalkumawat2005/DSA-/tree/master/0258-add-digits) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vishalkumawat2005/DSA-/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vishalkumawat2005/DSA-/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
