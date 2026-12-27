@@ -216,6 +216,7 @@
 | [0867-transpose-matrix](https://github.com/vishalkumawat2005/DSA-/tree/master/0867-transpose-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vishalkumawat2005/DSA-/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/vishalkumawat2005/DSA-/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/vishalkumawat2005/DSA-/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -255,6 +256,7 @@
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/vishalkumawat2005/DSA-/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3024-type-of-triangle](https://github.com/vishalkumawat2005/DSA-/tree/master/3024-type-of-triangle) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/vishalkumawat2005/DSA-/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3894-traffic-signal-color](https://github.com/vishalkumawat2005/DSA-/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -308,6 +310,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/vishalkumawat2005/DSA-/tree/master/2390-removing-stars-from-a-string) |
 | [2942-find-words-containing-character](https://github.com/vishalkumawat2005/DSA-/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/vishalkumawat2005/DSA-/tree/master/3019-number-of-changing-keys) |
+| [3894-traffic-signal-color](https://github.com/vishalkumawat2005/DSA-/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
