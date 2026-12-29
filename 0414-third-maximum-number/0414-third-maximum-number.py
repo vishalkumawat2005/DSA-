@@ -1,23 +1,16 @@
 class Solution:
     def thirdMax(self, nums: list[int]) -> int:
-
-        n = len(nums)
-
-        max1, max2, max3 = float('-inf'), float('-inf'), float('-inf')
-
-        for i in range(n):
-            if nums[i] > max1:
-                max1 = nums[i]
-
-        for i in range(n):
-            if nums[i] > max2 and nums[i] != max1:
-                max2 = nums[i]
-
-        for i in range(n):
-            if nums[i] > max3 and nums[i] != max1 and nums[i] != max2:
-                max3 = nums[i]
-
-        if max3 == float('-inf'):
-            return max1
-
-        return max3
+        fir,sec,third=float("-inf"),float("-inf"),float("-inf")
+        for i in nums:
+            if i >fir:
+                third=sec
+                sec=fir
+                fir=i
+            elif i>sec and i!=fir:
+                third=sec
+                sec=i
+            elif i>third and i!=fir and i!=sec:
+                third=i
+        if third==float("-inf"):
+            return fir
+        return third
